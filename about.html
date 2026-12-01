@@ -1,69 +1,107 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>About - GreenStar</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  </head>
-  <body>
-   
-  
-<nav class="navbar navbar-dark bg-success">
-  <div class="container">
-    <a class="navbar-brand" href="#">GreenStar
-    
-    </a> 
-   
-    <form class="d-flex" role="search"></form>
-    
-          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="about.html">about</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="contact.html">contact</a>
-
-
-      
+    <style>
      
-    </form>
-  </div>
-</nav>
-<section class="container text-center
-py-5">
+      .about-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .about-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 1rem 3rem rgba(25, 135, 84, 0.15) !important;
+      }
+    </style>
+  </head>
+  <body class="bg-light">
 
-<h1>Green House Sekolah</h1>
+   
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">🌿 GreenStar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto gap-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" aria-current="page" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-</div>
-<p>
-Mengenal dan merawat hewan
-di lingkungan sekolah.
-</p>
+    
+    <section class="container py-5">
+      <!-- Header Section -->
+      <div class="text-center mb-5">
+        <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill px-3 py-2 mb-2 fw-semibold">
+          TENTANG KAMI
+        </span>
+        <h1 class="display-5 fw-bold text-dark">Green House Sekolah</h1>
+        <p class="lead text-muted mx-auto" style="max-width: 600px;">
+          Mengenal dan merawat berbagai satwa lucu di lingkungan sekolah sebagai sarana edukasi dan kepedulian alam.
+        </p>
+        <div class="d-flex justify-content-center gap-2 mt-3">
+          <a href="#plants" class="btn btn-success rounded-pill px-4 shadow-sm">
+            Explore Animal
+          </a>
+          <a href="contact.html" class="btn btn-outline-success rounded-pill px-4">
+            Kirim Pesan
+          </a>
+        </div>
+      </div>
 
-<a href="#plants" class="btn btn-
-success">
-
-Explore Animal.
-</a>
-<br>
-<button
-type="submit"
-class="btn btn-success">
-Kirim Pesan
-  <div class="card card-row" style="max-width: 540px;">
-  <img src="img/fix3.jpeg" class="card-img-start" alt="...">
-  <div class="card-body">
-    <h4 class="card-title">lucu</h4>
-    <p class="card-text">hewan lucu grinhous</p>
-    <p class="card-text"><small class="fg-2">good</small></p>
-  </div>
-</button>
-</section>
-
-
-
+     
+      <div class="card about-card border-0 rounded-4 shadow overflow-hidden mx-auto" style="max-width: 850px;">
+        <div class="row g-0 align-items-center">
+         
+          <div class="col-md-5 position-relative">
+            <img src="img/fix3.jpeg" class="img-fluid w-100 h-100 object-fit-cover" style="min-height: 280px;" alt="Hewan Green House">
+            <span class="position-absolute top-0 start-0 m-3 badge bg-white text-success shadow-sm rounded-pill px-3 py-2">
+              🐔 Satwa Sekolah
+            </span>
+          </div>
+          
+        
+          <div class="col-md-7">
+            <div class="card-body p-4 p-md-5 text-start">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="card-title fw-bold text-dark mb-0">Hewan Lucu Green House</h3>
+                <span class="badge bg-success rounded-pill">Good</span>
+              </div>
+              <p class="card-text text-muted mb-4">
+                Di area Green House ini, siswa dapat berinteraksi langsung, memberi makan, serta belajar menjaga kebersihan kandang dan kesehatan hewan-hewan yang dirawat di sekolah.
+              </p>
+              
+ 
+              <div class="row g-2 mb-3">
+                <div class="col-6">
+                  <div class="p-2 bg-success-subtle rounded-3 text-success-emphasis small fw-medium">
+                    ✅ Terawat & Sehat
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-2 bg-success-subtle rounded-3 text-success-emphasis small fw-medium">
+                    🌱 Edukasi Siswa
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   </body>
